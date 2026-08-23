@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/octaveprogram.github.io/static/css/main.bb452271.css",
+    "main.js": "/octaveprogram.github.io/static/js/main.5a2388a9.js",
+    "index.html": "/octaveprogram.github.io/index.html",
+    "main.bb452271.css.map": "/octaveprogram.github.io/static/css/main.bb452271.css.map",
+    "main.5a2388a9.js.map": "/octaveprogram.github.io/static/js/main.5a2388a9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb452271.css",
+    "static/js/main.5a2388a9.js"
+  ]
+}
