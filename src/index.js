@@ -13,11 +13,11 @@ import NotFound from "./views/not-found";
 
 const App = () => {
   return (
-    <Router>
+    <Router basename={process.env.PUBLIC_URL}>
       <Switch>
         <Route component={Home} exact path="/" />
-        <Route component={NotFound} path="**" />
-        <Redirect to="**" />
+        <Route component={NotFound} path="*" />
+        <Redirect to="*" />
       </Switch>
     </Router>
   );
